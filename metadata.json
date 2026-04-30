@@ -1,0 +1,6 @@
+{
+  "name": "AutoAgent IDE",
+  "description": "A web-based IDE with an integrated autonomous AI agent capable of directly writing and modifying workspace files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
