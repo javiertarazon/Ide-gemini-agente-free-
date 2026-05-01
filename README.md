@@ -30,17 +30,20 @@ This project uses modern web development tools:
     npm install
     \`\`\`
 
-2.  **Environment Variables**
-    You must create a \`.env\` file in the root of the project with your Gemini API key:
-    \`\`\`env
-    GEMINI_API_KEY=your_api_key_here
-    \`\`\`
+## Configuration & External Providers
 
-3.  **Run Development Server**
-    \`\`\`bash
-    npm run dev
-    \`\`\`
-    The application will be available at \`http://localhost:3000\`.
+This agent interface is **fully model-agnostic**. It can connect to:
+- **Google Gemini** (Native API)
+- **OpenAI**
+- **OpenRouter** (For Claude 3.5 Sonnet, Llama 3, NVIDIA, Anthropic, etc)
+- **Local/Custom Endpoints** (e.g., LMStudio, Ollama)
+
+**To configure your AI Provider:**
+1. Run the application (`npm run dev`).
+2. Open the sidebar and click the **Settings** tab.
+3. Select your provider.
+4. Enter your provider's API Key and the Model Name you wish to use.
+5. Configuration is stored locally in your browser.
 
 ## Export to GitHub
 
